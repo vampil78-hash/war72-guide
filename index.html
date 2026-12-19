@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>전쟁 첫 72시간 생존 가이드</title>
+<meta name="description" content="전시 민방공 경보별 대피 요령과 비상 준비물 체크리스트">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f9,#0c1320);--card:light-dark(#fff,#162034);--ink:light-dark(#121826,#eef1f6);--mute:light-dark(#4b5568,#a9b3c4);--navy:#16233b;--navy2:#22355a;--red:#d7322b;--yel:#f6c445;--grn:#1f9d55;--line:light-dark(#dde2ea,#2a3550);--soil:#7a5a3c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+h1,h2,h3{line-height:1.15;margin:0}h2{font-size:clamp(24px,5vw,34px);font-weight:900}
+.w{max-width:1100px;margin:0 auto;padding:0 18px}section{padding:52px 0}.lead{color:var(--mute);margin:8px 0 22px}
+svg{display:block}.ic{width:40px;height:40px;flex:none;color:var(--red)}
+.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
+@keyframes pulse{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(1.4)}}@keyframes down{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}@keyframes up{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}@keyframes drift{0%,100%{transform:translateX(0)}50%{transform:translateX(10px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--navy);color:#fff;padding:36px 0 0;overflow:hidden}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:24px;align-items:center}
+.hero h1{font-size:clamp(32px,6.5vw,52px);font-weight:900;line-height:1.08}
+.hero h1 em{font-style:normal;color:var(--yel)}
+.hero p{color:#c8d1e0;margin:14px 0 0;max-width:520px}
+.scene{width:100%;height:auto}
+.wv{transform-origin:70px 62px;animation:pulse 1.8s infinite}.wv2{animation-delay:.9s}
+.ar{animation:down 1.6s infinite}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:22px 0 34px}
+.rule{border-radius:14px;padding:16px;display:flex;gap:14px;align-items:center}
+.rule svg{width:54px;height:54px;flex:none}
+.rule b{display:block;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.15}
+.rule span{display:block;font-size:14px;margin-top:4px}
+.r1{background:var(--red)}.r2{background:var(--navy2)}.r3{background:var(--yel);color:#1a1a1a}
+@media(max-width:820px){.hgrid{grid-template-columns:1fr}.rules{grid-template-columns:1fr}}
+nav{position:sticky;top:0;z-index:5;background:var(--navy);border-top:1px solid #2b3c5e}
+nav .scroll{display:flex;gap:4px;padding:6px 12px;max-width:1100px;margin:0 auto}
+nav a{flex:none;color:#e6ebf3;text-decoration:none;font-size:14px;padding:10px 12px;border-radius:8px}
+nav a:hover,nav a:focus-visible{background:#2b3c5e;outline:none}
+</style>
+<header class="hero">
+ <div class="w">
+  <div class="hgrid">
+   <div>
+    <h1>전쟁이 나면<br><em>멀리</em>가 아니라<br><em>깊이</em> 숨으세요</h1>
+    <p>사이렌이 울리면 차를 몰고 멀리 가지 말고 가장 가까운 지하로 가세요. 화학무기 공격일 때만 반대로 높은 곳으로 갑니다. 아래 체크리스트로 오늘 미리 준비해 두세요.</p>
+   </div>
+   <svg class="scene" viewBox="0 0 600 330" role="img" aria-label="사이렌이 울리자 사람들이 지하철역 계단을 내려가 지하 대피소로 들어가는 그림">
+    <rect width="600" height="180" fill="#1d2d4c"/>
+    <g fill="#2a3e66"><rect x="150" y="70" width="60" height="110"/><rect x="215" y="40" width="50" height="140"/><rect x="420" y="55" width="70" height="125"/><rect x="495" y="90" width="55" height="90"/><rect x="555" y="60" width="45" height="120"/></g>
+    <g fill="#3c5487"><rect x="160" y="85" width="10" height="10"/><rect x="185" y="85" width="10" height="10"/><rect x="160" y="110" width="10" height="10"/><rect x="225" y="60" width="10" height="10"/><rect x="245" y="80" width="10" height="10"/><rect x="435" y="75" width="12" height="10"/><rect x="460" y="100" width="12" height="10"/><rect x="505" y="110" width="10" height="10"/></g>
+    <g stroke="#c8d1e0" stroke-width="3" fill="none"><path d="M60 180 L70 70 L80 180 M63 140 H77 M66 110 H74"/></g>
+    <rect x="56" y="54" width="28" height="16" rx="4" fill="#f6c445"/>
+    <g fill="none" stroke="#f6c445" stroke-width="3"><circle class="wv" cx="70" cy="62" r="26"/><circle class="wv wv2" cx="70" cy="62" r="26"/></g>
+    <rect y="180" width="600" height="150" fill="#5b4330"/>
+    <rect x="0" y="176" width="600" height="8" fill="#8b96aa"/>
+    <path d="M300 130 Q360 100 420 130 V184 H300 Z" fill="#6f86b5"/><rect x="306" y="134" width="108" height="50" fill="#9fb3d9" opacity=".5"/>
+    <rect x="318" y="112" width="84" height="18" rx="3" fill="#f6c445"/><text x="360" y="125" text-anchor="middle" font-size="11" font-weight="700" fill="#16233b">민방위 대피소</text>
+    <path d="M312 184 L330 184 L330 196 L348 196 L348 208 L366 208 L366 220 L384 220 L384 232 L402 232 L402 244 L312 244 Z" fill="#a7a091"/>
+    <rect x="130" y="244" width="430" height="70" rx="6" fill="#d9d4c7"/><rect x="138" y="252" width="414" height="54" rx="4" fill="#eeebe3"/>
+    <rect x="150" y="262" width="60" height="10" rx="2" fill="#b9b2a2"/>
+    <g fill="#16233b"><circle cx="230" cy="276" r="7"/><rect x="223" y="284" width="14" height="20" rx="5"/><circle cx="258" cy="280" r="6"/><rect x="252" y="287" width="12" height="17" rx="4"/><circle cx="460" cy="276" r="7"/><rect x="453" y="284" width="14" height="20" rx="5"/><circle cx="490" cy="276" r="7"/><rect x="483" y="284" width="14" height="20" rx="5"/></g>
+    <g fill="#f6c445"><circle cx="338" cy="186" r="6"/><rect x="333" y="192" width="11" height="15" rx="4"/><circle cx="374" cy="210" r="6"/><rect x="369" y="216" width="11" height="15" rx="4"/></g>
+    <g fill="#fff"><circle cx="250" cy="160" r="6"/><rect x="245" y="166" width="11" height="15" rx="4"/><circle cx="276" cy="162" r="6"/><rect x="271" y="168" width="11" height="13" rx="4"/></g>
+    <g class="ar"><path d="M540 196 V232 M528 222 L540 236 L552 222" stroke="#d7322b" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="545" y="322" text-anchor="end" font-size="13" font-weight="700" fill="#5b4330">지하 대피소</text>
+   </svg>
+  </div>
+  <div class="rules">
+   <div class="rule r1"><svg viewBox="0 0 54 54"><path d="M27 8 V40 M15 29 L27 42 L39 29" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 48 H48" stroke="#fff" stroke-width="3"/></svg><div><b>즉시 지하로</b><span>공습·핵경보 사이렌(1분 물결 소리)이 울리면 가까운 대피소·지하철역·지하주차장으로</span></div></div>
+   <div class="rule r2"><svg viewBox="0 0 54 54"><rect x="6" y="18" width="34" height="16" rx="5" fill="#8b96aa"/><circle cx="14" cy="36" r="5" fill="#fff"/><circle cx="32" cy="36" r="5" fill="#fff"/><path d="M38 10 L50 44 M50 10 L38 44" stroke="#d7322b" stroke-width="5" stroke-linecap="round"/></svg><div><b>남쪽 말고 가까운 곳</b><span>전시 도로는 마비되고 남부도 공격 범위. 무작정 남쪽으로 운전하지 말 것</span></div></div>
+   <div class="rule r3"><svg viewBox="0 0 54 54"><path d="M2 46 Q12 38 22 46 T42 46 T54 44 V54 H2Z" fill="#9b8a1a" opacity=".6"/><rect x="18" y="12" width="18" height="34" fill="#16233b"/><path d="M27 32 V4 M18 13 L27 3 L36 13" stroke="#1f9d55" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>화학무기만 위로</b><span>독가스는 공기보다 무거워 낮은 곳에 고임. 지하 금지, 건물 고층으로</span></div></div>
+  </div>
+ </div>
+</header>
+<nav aria-label="목차"><div class="scroll">
+ <a href="#siren">경보 종류</a><a href="#attack">공격 유형별</a><a href="#prep">평상시 준비</a><a href="#ten">경보 후 10분</a><a href="#home">자택 72시간</a><a href="#bag">생존 배낭</a><a href="#family">가족 집결</a><a href="#find">대피소 찾기</a><a href="#granvia">그란비아 스타 소집동의서</a>
+</div></nav>
+
+<style>
+.sirens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.sir{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;border-left:6px solid var(--c);display:flex;gap:16px}
+.sir .spk{width:56px;height:56px;flex:none;color:var(--c)}
+.sir h3{font-size:20px}.sir .sig{display:inline-block;margin:6px 0;font-weight:700;font-size:14px;padding:3px 10px;border-radius:99px;background:var(--c);color:#fff}
+.sir p{margin:0;color:var(--mute);font-size:15px}
+.wave{height:30px;width:100%;margin:4px 0;color:var(--c)}
+@media(max-width:640px){.sirens{grid-template-columns:1fr}}
+</style>
+<section id="siren"><div class="w">
+ <h2>경보는 소리로 구분합니다</h2>
+ <p class="lead">사이렌이 울리는 건 공습경보와 핵경보 두 가지뿐이고, 나머지는 음성방송으로 나옵니다.</p>
+ <div class="sirens" id="sirens"></div>
+</div></section>
+
+<style>
+.atk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ac{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.ac .top{background:var(--c);color:var(--t,#fff);padding:16px 18px 0}
+.ac .top small{display:block;font-size:13px;opacity:.9}
+.ac .top h3{font-size:24px;font-weight:900;margin-top:2px}
+.ac .dir{font-size:15px;font-weight:700;margin-top:6px}
+.ac .pic{width:100%;height:auto;margin-top:10px}
+.ac ol{margin:0;padding:16px 18px 18px 36px}
+.ac li{margin-bottom:10px;font-size:15px}.ac li b{display:block}
+.mvd{animation:down 1.6s infinite}.mvu{animation:up 1.6s infinite}.gas{animation:drift 3s infinite}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+@media(max-width:860px){.atk{grid-template-columns:1fr}}
+</style>
+<section id="attack" style="padding-top:8px"><div class="w">
+ <h2>공격 유형별 행동요령</h2>
+ <p class="lead">대피 방향이 다른 것은 화학무기 하나뿐입니다.</p>
+ <div class="atk" id="atk"></div>
+ <p class="note">※ KF94 마스크나 젖은 손수건은 방독면이 없을 때의 임시 방편이며, 화학작용제를 완전히 막지는 못합니다.</p>
+</div></section>
+
+<style>
+.ck{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 18px}
+.ck label{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck label:last-child{border-bottom:0}
+.ck input{appearance:none;flex:none;width:26px;height:26px;margin:0;border:2px solid #8b96aa;border-radius:7px;display:grid;place-content:center;cursor:pointer}
+.ck input:checked{background:var(--grn);border-color:var(--grn)}
+.ck input:checked::after{content:"";width:12px;height:7px;border:3px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-2px)}
+.ck input:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.ck input:checked~span{color:var(--mute);text-decoration:line-through}
+.ck span{flex:1}.ck span b{display:block}.ck span small{color:var(--mute);font-size:14px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.prog{font-weight:700;color:var(--grn);font-size:15px}
+.bar{height:6px;background:var(--line);border-radius:9px;margin:0 0 18px;overflow:hidden}.bar i{display:block;height:100%;background:var(--grn);width:0;transition:width .3s}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+</style>
+<section id="prep" style="background:light-dark(#e9edf3,#111a2b)"><div class="w">
+ <div class="head"><h2>01 평상시 사전 준비</h2><span class="prog" data-p="prep"></span></div>
+ <p class="lead">지금, 평화로울 때만 할 수 있는 일입니다.</p>
+ <div class="bar"><i data-b="prep"></i></div>
+ <div class="ck" data-list="prep"></div>
+</div></section>
+
+<section id="ten"><div class="w two">
+ <div>
+  <div class="head"><h2>02 경보 직후 10분</h2><span class="prog" data-p="ten"></span></div>
+  <p class="lead">골든타임. 대피 전 집에 있다면 이것부터.</p>
+  <div class="bar"><i data-b="ten"></i></div>
+  <div class="ck" data-list="ten"></div>
+ </div>
+ <div id="home">
+  <div class="head"><h2>03 단수·자택 72시간</h2><span class="prog" data-p="home"></span></div>
+  <p class="lead">집에 머물러야 할 때를 대비한 준비물.</p>
+  <div class="bar"><i data-b="home"></i></div>
+  <div class="ck" data-list="home"></div>
+ </div>
+</div></section>
+
+<style>
+#bag{background:var(--navy);color:#fff}
+#bag .lead{color:#c8d1e0}
+.bgrid{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:28px;align-items:start}
+.pack{width:100%;max-width:300px;height:auto;margin:0 auto}
+#bag .ck{background:#1f2e4b;border-color:#2e4068}#bag .ic{color:var(--yel)}
+#bag .ck label{border-color:#2e4068}#bag .ck span small,#bag .ck input:checked~span{color:#a9b6cc}
+#bag .bar{background:#2e4068}
+.tip{background:var(--navy2);border-radius:12px;padding:14px 16px;margin-top:16px;font-size:15px;color:#dbe3ef}
+@media(max-width:820px){.bgrid{grid-template-columns:1fr}.pack{max-width:220px}}
+</style>
+<section id="bag"><div class="w">
+ <div class="head"><h2>04 생존 배낭 필수 7가지</h2><span class="prog" data-p="bag"></span></div>
+ <p class="lead">무채색 일반 배낭, 5~10kg 이하. 1인 1배낭을 현관 등 바로 챙길 수 있는 곳에.</p>
+ <div class="bar"><i data-b="bag"></i></div>
+ <div class="bgrid">
+  <svg class="pack" viewBox="0 0 240 280" role="img" aria-label="생존 배낭 그림">
+   <path d="M80 50 Q80 18 120 18 Q160 18 160 50" fill="none" stroke="#5d6b85" stroke-width="12"/>
+   <rect x="40" y="46" width="160" height="210" rx="40" fill="#6b778e"/>
+   <rect x="52" y="60" width="136" height="80" rx="30" fill="#7d8aa3"/>
+   <rect x="64" y="150" width="112" height="86" rx="18" fill="#59647a"/>
+   <path d="M64 176 H176" stroke="#4a5468" stroke-width="4"/><rect x="108" y="168" width="24" height="10" rx="3" fill="#c8a24a"/>
+   <rect x="20" y="100" width="24" height="96" rx="10" fill="#5d6b85"/><rect x="196" y="100" width="24" height="96" rx="10" fill="#5d6b85"/>
+   <rect x="198" y="80" width="18" height="34" rx="5" fill="#8fc3ef"/><rect x="202" y="72" width="10" height="10" rx="2" fill="#2f6ea8"/>
+   <rect x="96" y="2" width="14" height="26" rx="3" fill="#e8a33a" transform="rotate(-12 103 15)"/><path d="M102 0 Q98 -10 104 -16 Q110 -8 104 0Z" fill="#f6c445"/>
+   <rect x="128" y="0" width="54" height="30" rx="6" fill="#3a465c"/><circle cx="143" cy="15" r="8" fill="#8b96aa"/><rect x="158" y="8" width="16" height="4" fill="#f6c445"/><path d="M178 0 L190 -18" stroke="#8b96aa" stroke-width="3"/>
+  </svg>
+  <div>
+   <div class="ck" data-list="bag"></div>
+   <div class="tip">군복·전술배낭·큰 칼은 피하세요. 오인받을 수 있습니다. 식량 유통기한과 건전지 상태는 주기적으로 점검하세요.</div>
+  </div>
+ </div>
+</div></section>
+
+<style>
+.fgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:center}
+.map{width:100%;height:auto;border-radius:16px;background:light-dark(#e6eef3,#18253a)}
+@media(max-width:820px){.fgrid{grid-template-columns:1fr}}
+</style>
+<section id="family"><div class="w">
+ <div class="head"><h2>05 통신 두절 시 가족 집결</h2><span class="prog" data-p="family"></span></div>
+ <p class="lead">휴대폰이 안 될 때를 가정하고, 가족과 미리 정해 두세요.</p>
+ <div class="bar"><i data-b="family"></i></div>
+ <div class="fgrid">
+  <div class="ck" data-list="family"></div>
+  <svg class="map" viewBox="0 0 360 240" role="img" aria-label="집에서 1차 집결지인 학교, 2차 집결지인 외곽 친척집으로 이어지는 약도">
+   <path d="M0 80 H360 M0 170 H360 M120 0 V240 M260 0 V240" style="stroke:light-dark(#fff,#24344f)" stroke-width="14"/>
+   <path d="M60 190 C100 120 150 110 190 70 S300 40 320 30" fill="none" stroke="#d7322b" stroke-width="4" stroke-dasharray="10 8"/>
+   <g><rect x="40" y="180" width="40" height="30" fill="#6b778e"/><path d="M34 182 L60 160 L86 182Z" fill="#d7322b"/><text x="60" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">우리 집</text></g>
+   <g><rect x="160" y="52" width="64" height="36" fill="#f6c445"/><path d="M154 54 L192 34 L230 54Z" fill="#c99a12"/><circle cx="192" cy="68" r="8" fill="#fff" stroke="#16233b" stroke-width="2"/><path d="M192 63 V68 H196" stroke="#16233b" stroke-width="2" fill="none"/><text x="192" y="108" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">1차: 학교 시계탑</text></g>
+   <g><rect x="298" y="14" width="40" height="30" fill="#1f9d55"/><path d="M292 16 L318 0 L344 16Z" fill="#16233b"/><text x="318" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">2차: 친척집</text></g>
+  </svg>
+ </div>
+</div></section>
+
+<style>
+#find{background:light-dark(#fff4d6,#2a2412)}
+.links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.lk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;color:inherit;text-decoration:none;display:block}
+.lk b{display:block;font-size:17px}.lk span{font-size:14px;color:var(--mute)}
+a.lk:hover,a.lk:focus-visible{border-color:var(--red);outline:none}
+.big{font-size:28px;font-weight:900;color:var(--red)}
+@media(max-width:860px){.links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{background:var(--navy);color:#b7c2d4;font-size:14px;padding:26px 0}
+footer p{margin:4px 0}
+.reset{margin-top:12px;background:transparent;color:#fff;border:1px solid #4a5d82;border-radius:10px;padding:10px 16px;font:inherit;font-size:14px;cursor:pointer;min-height:44px}
+</style>
+<section id="find"><div class="w">
+ <h2>내 주변 대피소, 지금 확인해 두세요</h2>
+ <p class="lead">아파트 지하, 지하철역, 지하상가 등이 민방위 대피소로 지정되어 있습니다. 위치를 미리 알아 두고 지도를 인쇄해 두면 통신이 끊겨도 찾아갈 수 있습니다.</p>
+ <div class="links">
+  <a class="lk" href="https://www.safekorea.go.kr" target="_blank" rel="noopener"><b>국민재난안전포털</b><span>대피소·비상급수시설 조회</span></a>
+  <div class="lk"><b>안전디딤돌 앱</b><span>앱스토어에서 ‘안전디딤돌’ 검색</span></div>
+  <div class="lk"><b>지도 앱</b><span>네이버·카카오맵·티맵에서 ‘민방위 대피소’ 검색</span></div>
+  <div class="lk"><b>KBS 1라디오</b><span>재난방송 청취. 건전지식 라디오 필수</span></div>
+ </div>
+ <p style="margin:22px 0 0">긴급 신고 <span class="big">119</span> 소방·구급 &nbsp; <span class="big">112</span> 경찰</p>
+</div></section>
+
+<style>
+#granvia{background:linear-gradient(180deg,#e8f2fd,#f7fbff);color:#121826}
+#granvia .brand{font-weight:900;letter-spacing:.02em;color:#1d3f8f;font-size:15px}
+#granvia h2{font-size:clamp(28px,6vw,46px);margin:10px 0 0}
+#granvia h2 mark{background:#d7322b;color:#fff;padding:0 10px;border-radius:6px;transform:skew(-6deg);display:inline-block}
+#granvia h2 b{color:#d7322b}
+#granvia .sub{font-size:17px;margin:14px 0 26px}
+#granvia .sub mark{background:#ffe95a}
+.gdead{display:grid;grid-template-columns:minmax(0,.55fr) minmax(0,1.45fr);gap:18px;background:#fff;border-radius:20px;padding:20px;box-shadow:0 6px 24px rgba(29,63,143,.12)}
+.cal{border-radius:16px;overflow:hidden;border:2px solid #f0d4d2;text-align:center;background:#fff;position:relative}
+.cal::before,.cal::after{content:"";position:absolute;top:-6px;width:8px;height:22px;border-radius:4px;background:#8b96aa}.cal::before{left:28%}.cal::after{right:28%}
+.cal .ch{background:#d7322b;color:#fff;font-weight:900;padding:14px 0 10px;font-size:18px}
+.cal .cb{padding:14px 8px 18px}.cal .cb span{display:block;font-weight:900;font-size:22px}.cal .cb b{display:block;color:#d7322b;font-size:clamp(28px,5vw,38px);font-weight:900;line-height:1.15;margin-top:6px}
+.gwarn{display:flex;gap:14px;align-items:center}
+.gwarn h3{color:#d7322b;font-size:22px;font-style:italic;font-weight:900}
+.gwarn p{margin:8px 0 0;font-size:17px;font-weight:700}.gwarn p em{font-style:normal;color:#d7322b}
+.gavel{width:120px;flex:none;height:auto}
+.gban{display:block;width:fit-content;max-width:100%;margin:34px auto 16px;background:#1d3f8f;color:#fff;font-weight:900;font-size:20px;padding:8px 26px;transform:skew(-10deg)}
+.goals{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.goal{background:#fff;border:1px solid #bcd4f2;border-radius:16px;padding:16px 8px;text-align:center;font-weight:700;font-size:15px}
+.goal svg{width:46px;height:46px;margin:0 auto 8px;color:#1d5fd1}.goal small{display:block;font-weight:500;color:#4b5568;font-size:13px}
+.gnote{margin:22px 0;background:#fff7d1;border:1px solid #f1d98a;border-radius:16px;padding:16px 20px;display:flex;gap:14px;align-items:center}
+.gnote b{font-size:clamp(18px,3.4vw,24px);font-weight:900}.gnote b em{font-style:normal;color:#d7322b}.gnote p{margin:4px 0 0}
+.gcta{background:#1d3f8f;color:#fff;border-radius:20px;padding:24px;display:flex;gap:18px;align-items:center}
+.gcta p{margin:0;font-size:clamp(20px,4vw,30px);font-weight:900;line-height:1.3}.gcta p em{font-style:normal;color:#ffe95a;font-size:1.25em}
+.gcta svg{width:84px;height:84px;flex:none}
+@media(max-width:820px){.gdead{grid-template-columns:1fr}.goals{grid-template-columns:repeat(2,minmax(0,1fr))}.goal:last-child{grid-column:1/-1}.gavel{width:80px}}
+</style>
+<section id="granvia"><div class="w">
+ <div class="brand">GRANVIA STAR · 동탄역 그란비아 스타</div>
+ <h2><mark>소집동의서,</mark><br>지금 <b>꼭</b> 필요한 이유!</h2>
+ <p class="sub">관리인 공석으로 인한 관리 공백을 해소하고<br><mark>우리의 재산권을 지키기 위해</mark>, 지금 바로 함께해 주세요!</p>
+ <div class="gdead">
+  <div class="cal"><div class="ch">핵심 기한</div><div class="cb"><span>2027년 3월</span><b>5년차<br>하자보수</b></div></div>
+  <div class="gwarn">
+   <div><h3>☑ 지금 준비하지 않으면?</h3><p>하자보수 권리 행사 시기를 놓쳐 본래 시공사가 부담해야 할 보수비용을 <em>소유주가 부담할 수 있습니다!</em></p></div>
+   <svg class="gavel" viewBox="0 0 120 110" aria-hidden="true"><rect x="20" y="92" width="80" height="14" rx="5" fill="#8a4b22"/><rect x="34" y="82" width="52" height="12" rx="4" fill="#a85d2c"/><g transform="rotate(-35 60 40)"><rect x="56" y="34" width="60" height="10" rx="5" fill="#a85d2c"/><rect x="24" y="16" width="36" height="46" rx="8" fill="#8a4b22"/><rect x="34" y="16" width="16" height="46" fill="#d9a441"/></g><path d="M96 14 L102 4 M104 22 L116 18 M88 10 L88 0" stroke="#f6c445" stroke-width="4" stroke-linecap="round"/></svg>
+  </div>
+ </div>
+ <span class="gban">이번 관리단집회의 주요 목적</span>
+ <div class="goals" id="goals"></div>
+ <div class="gnote"><svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><rect x="4" y="8" width="32" height="32" rx="5" fill="none" stroke="#d7322b" stroke-width="4"/><path d="M12 24 L20 32 L44 6" fill="none" stroke="#d7322b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>소집동의서는 <em>특정 후보 지지가 아닙니다!</em></b><p>소유주들이 함께 모여 우리의 권리를 행사하기 위한 절차입니다.</p></div></div>
+ <div class="gcta"><svg viewBox="0 0 84 84" aria-hidden="true"><path d="M10 34 H26 L62 14 V70 L26 50 H10Z" fill="#fff"/><path d="M14 50 L22 72 H32 L28 50" fill="#d7322b"/><rect x="58" y="12" width="10" height="60" rx="5" fill="#d7322b"/><path d="M72 30 L82 24 M72 42 H84 M72 54 L82 60" stroke="#ffe95a" stroke-width="4" stroke-linecap="round"/></svg><p>지금, 소집동의서 제출에<br><em>적극 동참</em>해 주십시오!</p></div>
+</div></section>
+
+<footer><div class="w">
+ <p><b style="color:#fff">게시자: 김미정</b></p>
+ <p>지정학연구소 영상 내용을 요약하고, 경보 신호는 행정안전부·지자체 민방공 경보 기준으로 정리했습니다.</p>
+ <p>실제 상황에서는 정부 재난방송과 안내를 우선 따르세요.</p>
+ <button class="reset" id="reset" type="button">체크 표시 모두 지우기</button>
+</div></footer>
+
+<script>
+{
+const P='<path d="',E='" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>';
+const sv=function(d){return '<svg class="ic" viewBox="0 0 48 48" aria-hidden="true">'+d+'</svg>'};
+const I={
+ car:P+'M8 30 L12 18 H36 L40 30 V36 H8Z M14 36 V40 M34 36 V40 M8 28 H40'+E+'<circle cx="15" cy="31" r="2" fill="currentColor"/><circle cx="33" cy="31" r="2" fill="currentColor"/>',
+ cash:'<rect x="6" y="14" width="36" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="24" cy="24" r="5" fill="none" stroke="currentColor" stroke-width="3"/>',
+ map:P+'M6 12 L18 8 L30 12 L42 8 V36 L30 40 L18 36 L6 40Z M18 8 V36 M30 12 V40'+E,
+ fam:'<circle cx="16" cy="14" r="5" fill="currentColor"/><circle cx="32" cy="14" r="5" fill="currentColor"/><circle cx="24" cy="26" r="4" fill="currentColor"/>'+P+'M8 36 Q16 22 24 34 Q32 22 40 36'+E,
+ tub:P+'M6 24 H42 V30 A8 8 0 0 1 34 38 H14 A8 8 0 0 1 6 30Z M12 24 V12 A4 4 0 0 1 20 12'+E+P+'M20 16 V19'+E,
+ valve:P+'M4 30 H44 M4 38 H44 M24 30 V18 M14 16 H34'+E+'<circle cx="24" cy="34" r="4" fill="currentColor"/>',
+ door:P+'M12 42 V6 H32 V42 M28 24 V26 M34 42 L44 42 L34 36Z'+E,
+ win:'<rect x="8" y="8" width="32" height="32" fill="none" stroke="currentColor" stroke-width="3"/>'+P+'M10 10 L38 38 M38 10 L10 38'+E,
+ drop:P+'M24 6 Q34 20 34 28 A10 10 0 0 1 14 28 Q14 20 24 6Z'+E+P+'M20 30 A4 4 0 0 0 24 34'+E,
+ fire:P+'M24 6 Q34 16 32 26 Q38 22 36 30 A12 12 0 0 1 12 30 Q12 20 20 14 Q20 22 24 22 Q22 14 24 6Z'+E,
+ wc:P+'M14 6 H30 V20 H14Z M10 22 H38 Q38 34 28 36 V42 H18 V36 Q10 34 10 22Z'+E,
+ tent:P+'M4 40 L24 8 L44 40Z M24 8 V40 M18 40 L24 28 L30 40'+E,
+ lighter:'<rect x="16" y="18" width="14" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="3"/>'+P+'M23 14 Q19 9 23 4 Q27 9 23 14Z'+E,
+ bottle:P+'M20 4 H28 V10 Q34 14 34 20 V42 H14 V20 Q14 14 20 10Z M14 26 H34'+E,
+ pill:'<rect x="6" y="18" width="36" height="14" rx="7" fill="none" stroke="currentColor" stroke-width="3" transform="rotate(-35 24 24)"/>'+P+'M18 30 L28 18'+E,
+ snack:'<rect x="8" y="16" width="32" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="3" transform="rotate(-20 24 24)"/>'+P+'M14 28 L12 34 M36 14 L34 20'+E,
+ bag:P+'M10 14 H38 L36 42 H12Z M18 14 Q18 6 24 6 Q30 6 30 14'+E,
+ id:'<rect x="4" y="10" width="40" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="15" cy="22" r="4" fill="currentColor"/>'+P+'M26 20 H38 M26 28 H36 M9 32 Q15 26 21 32'+E,
+ radio:'<rect x="4" y="16" width="40" height="24" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="28" r="6" fill="none" stroke="currentColor" stroke-width="3"/>'+P+'M28 24 H38 M28 32 H38 M10 16 L36 6'+E,
+ school:P+'M6 42 V20 L24 8 L42 20 V42Z M20 42 V32 H28 V42'+E+'<circle cx="24" cy="20" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/>',
+ house:P+'M6 22 L24 8 L42 22 M10 20 V42 H38 V20'+E+'<rect x="20" y="30" width="8" height="12" fill="currentColor"/>',
+ pen:P+'M10 38 L14 26 L32 8 L40 16 L22 34Z M10 38 L22 34'+E,
+ sub:P+'M8 42 H40 M12 42 V18 H36 V42 M16 22 H32 M18 28 L18 34 M30 28 L30 34'+E+P+'M24 4 V14 M20 10 L24 14 L28 10'+E
+};
+
+const S=[
+ {c:'#d7322b',t:'공습경보',sig:'사이렌 1분 + 음성방송',w:1,d:'적의 공격이 임박하거나 진행 중. 즉시 가장 가까운 지하 대피소로.'},
+ {c:'#8e1b1b',t:'핵경보',sig:'사이렌 1분 + 음성방송',w:1,d:'핵 공격이 임박하거나 진행 중. 지하 2층 이하 깊은 곳으로.'},
+ {c:'#b58a0e',t:'화생방경보',sig:'음성방송',w:0,d:'화학·생물·방사능 공격이 탐지되거나 예상될 때. 높은 곳, 밀폐된 실내로.'},
+ {c:'#4b5d80',t:'경계경보 · 경보해제',sig:'음성방송',w:0,d:'경계경보는 공격 예상 시, 대피 준비와 가스·전기 차단. 경보해제는 공격이 멎었을 때.'}
+];
+const spk=function(w){return '<svg class="spk" viewBox="0 0 56 56" aria-hidden="true"><path d="M8 22 H18 L32 10 V46 L18 34 H8Z" fill="currentColor"/>'+(w?'<path d="M38 20 Q44 28 38 36 M44 14 Q54 28 44 42" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>':'<path d="M38 22 H52 M38 28 H50 M38 34 H46" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>')+'</svg>'};
+let wp='';for(let i=0;i<7;i++){const x=i*46;wp+='M'+x+' 28 L'+(x+28)+' 4 L'+(x+46)+' 28 '}
+const wave='<svg class="wave" viewBox="0 0 322 32" preserveAspectRatio="none" aria-label="5초 상승 3초 하강을 반복하는 물결 소리"><path d="'+wp+'" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>';
+document.getElementById('sirens').innerHTML=S.map(function(s){return '<div class="sir" style="--c:'+s.c+'">'+spk(s.w)+'<div><h3>'+s.t+'</h3><span class="sig">'+s.sig+'</span>'+(s.w?wave+'<p style="font-size:13px;margin-bottom:6px">5초 올라가고 3초 내려가는 물결 소리를 1분간 반복</p>':'')+'<p>'+s.d+'</p></div></div>'}).join('');
+
+const PIC={
+ air:'<svg class="pic" viewBox="0 0 300 150" aria-hidden="true"><rect width="300" height="80" fill="#e5574f"/><g fill="#b8302a"><rect x="20" y="30" width="40" height="50"/><rect x="230" y="20" width="50" height="60"/></g><path d="M200 18 L208 34 L226 30 L214 44 L228 56 L208 54 L202 70 L194 54 L176 58 L188 44 L176 30 L194 34Z" fill="#f6c445"/><rect y="80" width="300" height="70" fill="#5b4330"/><rect y="76" width="300" height="6" fill="#8b96aa"/><rect x="80" y="30" width="80" height="50" fill="#6f86b5"/><rect x="80" y="90" width="80" height="48" rx="4" fill="#eeebe3"/><g fill="#16233b"><circle cx="104" cy="112" r="6"/><rect x="98" y="118" width="12" height="16" rx="4"/><circle cx="134" cy="112" r="6"/><rect x="128" y="118" width="12" height="16" rx="4"/></g><g class="mvd"><path d="M120 40 V70 M110 60 L120 72 L130 60" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>',
+ chem:'<svg class="pic" viewBox="0 0 300 150" aria-hidden="true"><rect width="300" height="150" fill="#f1cf60"/><rect y="118" width="300" height="32" fill="#7a5a3c"/><rect x="110" y="10" width="80" height="112" fill="#16233b"/><g fill="#8fb0e0"><rect x="122" y="22" width="16" height="12"/><rect x="162" y="22" width="16" height="12"/><rect x="122" y="46" width="16" height="12"/><rect x="162" y="46" width="16" height="12"/><rect x="122" y="70" width="16" height="12"/><rect x="162" y="70" width="16" height="12"/></g><g class="gas" fill="#9aa324" opacity=".75"><path d="M-10 122 Q20 96 50 112 T110 108 T170 116 T230 104 T310 114 V150 H-10Z"/></g><g class="mvu"><path d="M230 96 V36 M216 50 L230 34 L244 50" stroke="#1f9d55" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M40 62 L68 90 M68 62 L40 90" stroke="#d7322b" stroke-width="6" stroke-linecap="round"/><text x="54" y="54" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1a1a">지하 금지</text></svg>',
+ nuke:'<svg class="pic" viewBox="0 0 300 150" aria-hidden="true"><rect width="300" height="150" fill="#8e1b1b"/><circle cx="60" cy="50" r="26" fill="#fff4b0"/><g stroke="#fff4b0" stroke-width="3"><path d="M60 10 V0 M60 90 V100 M20 50 H8 M100 50 H112 M32 22 L24 14 M88 22 L96 14 M32 78 L24 86 M88 78 L96 86"/></g><rect y="104" width="300" height="46" fill="#5b4330"/><rect y="100" width="300" height="6" fill="#8b96aa"/><g fill="#f0e2d0"><ellipse cx="200" cy="94" rx="46" ry="7"/><circle cx="250" cy="90" r="9"/></g><path d="M246 82 Q258 78 258 92" stroke="#16233b" stroke-width="4" fill="none"/><path d="M170 92 L140 92" stroke="#3a4a6a" stroke-width="6" stroke-linecap="round"/><text x="200" y="76" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">폭발 반대로 엎드리기</text><g class="mvd"><path d="M100 112 V140 M90 130 L100 142 L110 130" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>'
+};
+const A=[
+ {p:'air',c:'#d7322b',k:'포격·공습',e:'AIR RAID',dir:'대피 원칙: 아래로 ↓',i:[['즉시 지하로','지하철역, 아파트·빌딩 지하주차장, 지하상가 등 가장 가까운 견고한 지하 공간으로'],['유리창에서 멀리','대피소나 건물 안에서도 창문에서 떨어진 중심부·벽면 근처에서 대기'],['운전 중이면 우측 정차','시동을 끄고 키는 꽂아 둔 채 내려서 가까운 지하로'],['라디오 청취','KBS 1라디오나 재난방송을 들으며 정부 안내에 따라 행동']]},
+ {p:'chem',c:'#f6c445',t:'#1a1a1a',k:'화학무기',e:'CHEMICAL',dir:'대피 원칙: 위로 ↑ (지하 금지)',i:[['고층·높은 곳으로','화학가스는 공기보다 무거워 지면과 지하에 고임'],['호흡기·피부 보호','방독면, 없으면 마스크·젖은 손수건으로 코와 입을 막고 긴소매·장갑·우비로 피부 가리기'],['실내 밀폐','문·창문·환풍구를 닫고 틈을 테이프나 젖은 수건으로 막기. 에어컨·환풍기 끄기'],['오염 세척','노출된 옷은 비닐봉지에 밀봉, 흐르는 물과 비누로 피부를 15분 이상 씻기']]},
+ {p:'nuke',c:'#8e1b1b',k:'핵공격',e:'NUCLEAR',dir:'대피 원칙: 깊은 지하로 ↓↓',i:[['섬광을 보면 즉시 엎드리기','폭발 반대 방향으로 엎드려 눈·귀를 막고 입은 벌리고, 배는 바닥에서 띄우기'],['지하 2층 이하로','충격파가 지나가면 지하철역·깊은 콘크리트 지하 공간으로 이동'],['대피소 밀폐','입구·환기구·창문 틈을 테이프·비닐·젖은 천으로 막아 방사성 낙진 차단'],['오래 머물기','낙진 수치가 내려갈 때까지(영상 기준 최소 2주) 라디오를 들으며 정부 지침대로 대기']]}
+];
+document.getElementById('atk').innerHTML=A.map(function(a){return '<div class="ac" style="--c:'+a.c+';'+(a.t?'--t:'+a.t:'')+'"><div class="top"><small>'+a.e+'</small><h3>'+a.k+'</h3><div class="dir">'+a.dir+'</div>'+PIC[a.p]+'</div><ol>'+a.i.map(function(x){return '<li><b>'+x[0]+'</b>'+x[1]+'</li>'}).join('')+'</ol></div>'}).join('');
+
+const L={
+ prep:[['car','차량 연료 50% 이상 상시 유지','종이 도로지도도 차에 비치'],['cash','소액 현금 50~100만 원','1만 원·1천 원권으로 나눠 분산 보관 (달러 일부도)'],['map','대피소·비상급수시설 지도 인쇄','안전디딤돌 앱이나 국민재난안전포털에서 조회'],['fam','가족 1차·2차 집결지 약속','통신이 끊겨도 만날 수 있도록 오프라인으로']],
+ ten:[['tub','욕조·통에 수돗물 가득 받기','최우선. 약 200L 확보'],['valve','가스 밸브 잠그기, 전기 차단기 내리기',''],['door','현관문 틈 고정','문틀이 휘어 갇히지 않게 신발·책을 끼우기'],['win','유리창 보강','청테이프 부착, 두꺼운 커튼·매트리스로 가리기']],
+ home:[['drop','식수 소독용 무향 락스 + 안약공병','식품첨가물 표시 가정용 락스, 물 2L당 4방울, 30분 뒤 사용'],['fire','휴대용 가스버너와 부탄가스','생면은 날로 먹지 말고 익혀서'],['wc','간이 화장실','단수 시 변기 물 내리기 금지. 변기에 김장비닐 2겹 + 신문지나 모래'],['tent','실내 보온','원터치 텐트, 침대 옆 운동화·양말 대기']],
+ bag:[['lighter','① 불·보온','1회용 라이터 5개, 은박 보온담요, 핫팩'],['bottle','② 식수','500ml 생수 3~4병, 소분한 무향 락스'],['pill','③ 비상약','지사제, 항생제연고, 진통제, 지병 처방약, 여벌 안경'],['snack','④ 비상식','밤양갱, 초코바, 꿀스틱, 포도당 캔디'],['bag','⑤ 위생·보호','대형 김장비닐 10장, 청테이프, 목장갑, 운동화'],['id','⑥ 신분·기록','실물 신분증, 종이 가족관계증명서, 코팅한 가족사진'],['radio','⑦ 통신·구조','건전지식 소형 라디오, 헤드랜턴, 호루라기']],
+ family:[['school','1차 집결지 정하기','연락이 끊기면 모일 곳. 예: 동네 초등학교 시계탑 앞'],['house','2차 집결지 정하기','이동이 통제될 때 48시간 안에 갈 곳. 예: 외곽 친척집'],['pen','이동 메모 암호 정하기','벽면·기둥에 가족만 아는 표시로 이동 상황 남기기'],['sub','가까운 깊은 지하 대피처 확인','지하철역 지하 2층 이하 승강장 안쪽']]
+};
+const K='war72-checks';let st={};try{st=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+Object.keys(L).forEach(function(k){
+ document.querySelector('[data-list='+k+']').innerHTML=L[k].map(function(x,i){return '<label><input type="checkbox" id="'+k+'-'+i+'"'+(st[k+'-'+i]?' checked':'')+'>'+sv(I[x[0]])+'<span><b>'+x[1]+'</b>'+(x[2]?'<small>'+x[2]+'</small>':'')+'</span></label>'}).join('');
+});
+const upd=function(){Object.keys(L).forEach(function(k){const n=L[k].length,d=L[k].filter(function(_,i){return document.getElementById(k+'-'+i).checked}).length;document.querySelector('[data-p='+k+']').textContent=d+' / '+n+' 완료';document.querySelector('[data-b='+k+']').style.width=(d/n*100)+'%'})};
+document.addEventListener('change',function(e){if(e.target.type!=='checkbox')return;st[e.target.id]=e.target.checked;try{localStorage.setItem(K,JSON.stringify(st))}catch(x){}upd()});
+document.getElementById('reset').addEventListener('click',function(){st={};try{localStorage.removeItem(K)}catch(x){}document.querySelectorAll('.ck input').forEach(function(c){c.checked=false});upd()});
+upd();
+const G=[['<circle cx="24" cy="12" r="7" fill="currentColor"/><circle cx="10" cy="16" r="5" fill="currentColor"/><circle cx="38" cy="16" r="5" fill="currentColor"/><path d="M12 40 Q12 22 24 22 Q36 22 36 40Z M2 38 Q2 24 10 24 M46 38 Q46 24 38 24" fill="currentColor"/>','관리인 선임 및<br>관리 정상화',''],['<path d="M8 40 L30 18 M30 18 A8 8 0 1 0 22 10 L26 14 M40 40 L18 18 M18 18 A8 8 0 1 1 26 10" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>','5년차<br>하자보수 대응','조사·청구·권리확보'],['<rect x="8" y="4" width="26" height="36" rx="3" fill="none" stroke="currentColor" stroke-width="4"/><path d="M14 14 H28 M14 22 H28 M14 30 H22" stroke="currentColor" stroke-width="3"/><circle cx="34" cy="34" r="10" fill="#1d9bd1"/><path d="M29 34 L33 38 L40 30" stroke="#fff" stroke-width="3" fill="none"/>','관리규약 개정','권한·책임 명확화'],['<path d="M24 4 L40 10 V24 Q40 38 24 44 Q8 38 8 24 V10Z" fill="none" stroke="currentColor" stroke-width="4"/><path d="M16 24 L22 30 L32 18" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/>','관리위원회 구성','견제·감독'],['<rect x="6" y="30" width="8" height="14" fill="currentColor"/><rect x="18" y="22" width="8" height="22" fill="currentColor"/><rect x="30" y="14" width="8" height="30" fill="currentColor"/><path d="M6 22 L18 14 L28 18 L42 6 M34 6 H42 V14" stroke="currentColor" stroke-width="3" fill="none"/>','투명한 관리와<br>상가 가치 상승','회계공개·공실해소']];
+document.getElementById('goals').innerHTML=G.map(function(g){return '<div class="goal"><svg viewBox="0 0 48 48" aria-hidden="true">'+g[0]+'</svg>'+g[1]+(g[2]?'<small>('+g[2]+')</small>':'')+'</div>'}).join('');
+}
+</script>
+</body>
+</html>
